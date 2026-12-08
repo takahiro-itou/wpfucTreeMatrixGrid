@@ -42,6 +42,21 @@ public  class  TreeMatrixGrid : ScrollFrameworkElementBase
 //    Properties (Overrides).
 //
 
+public  override  double  ExtentHeight {
+    get { return  this.m_totalWidth; }
+}
+
+public  override  double  ExtentWidth  {
+    get { return  this.m_totalHeight;
+}
+
+public  override  double  SmallChangeX {
+    get { return  this.m_defaultCellWidth; }
+
+public  abstract  double  SmallChangeY {
+    get { return  this.m_defaultCellHeight; }
+}
+
 
 //========================================================================
 //
@@ -71,6 +86,14 @@ public  class  TreeMatrixGrid : ScrollFrameworkElementBase
 //
 //    Member Variables.
 //
+
+private   double            m_totalWidth;
+
+private   double            m_totalHeight;
+
+private   double            m_defaultCellWidth;
+
+private   double            m_defaultCellHeight;
 
 
 }   //  End op class  MatrixDisplay
