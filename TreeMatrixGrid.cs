@@ -22,7 +22,7 @@ namespace  WpfControl.Editor  {
 //    TreeMatrixGrid  class
 //
 
-public  class  TreeMatrixGrid
+public  class  TreeMatrixGrid : ScrollFrameworkElementBase
 {
 
 //========================================================================
