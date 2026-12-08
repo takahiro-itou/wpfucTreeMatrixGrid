@@ -47,11 +47,12 @@ public  override  double  ExtentHeight {
 }
 
 public  override  double  ExtentWidth  {
-    get { return  this.m_totalHeight;
+    get { return  this.m_totalHeight; }
 }
 
 public  override  double  SmallChangeX {
     get { return  this.m_defaultCellWidth; }
+}
 
 public  abstract  double  SmallChangeY {
     get { return  this.m_defaultCellHeight; }
