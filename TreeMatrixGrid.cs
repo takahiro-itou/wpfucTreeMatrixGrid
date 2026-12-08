@@ -54,7 +54,7 @@ public  override  double  SmallChangeX {
     get { return  this.m_defaultCellWidth; }
 }
 
-public  abstract  double  SmallChangeY {
+public  override  double  SmallChangeY {
     get { return  this.m_defaultCellHeight; }
 }
 
