@@ -97,6 +97,6 @@ private   double            m_defaultCellWidth;
 private   double            m_defaultCellHeight;
 
 
-}   //  End op class  MatrixDisplay
+}   //  End of class  TreeMatrixGrid
 
 }   //  End of namespace  WpfControl.Editor
